@@ -217,16 +217,6 @@ CPT-Agent/
 
 ---
 
-## 📚 Citation
-
-If CPT-Agent helps your work, please cite:
-
-
-```bibtex
-
-```
-
----
 
 [//]: # (## 🤝 Contributing)
 
