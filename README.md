@@ -215,7 +215,6 @@ CPT-Agent/
 
 * Some of the code in the toolkits and interpreters is adapted from [Autogen](https://github.com/microsoft/autogen).
 
----
 
 
 [//]: # (## 🤝 Contributing)
